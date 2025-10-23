@@ -1,0 +1,176 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(45deg, #082567, #003153);
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  float: left;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #00000070;
+}
+
+.navbar a.active {
+  background-color: #120A8F;
+  font-weight: bold;
+}
+
+.right-text {
+  float: right;
+  padding: 14px 20px;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero-text {
+  text-align: center;
+  margin: 50px 0 20px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #e0e0e0;
+}
+
+/* Card Container */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px;
+}
+
+.card {
+  background-color: white;
+  color: black;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px;
+  color: #f33607;
+}
+
+.card p {
+  margin: 0 15px 20px;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Tombol "Pesan Sekarang" (versi diperbarui) */
+.card button {
+  margin: 10px 15px 20px;
+  padding: 8px 14px; /* lebih kecil dan proporsional */
+  background: linear-gradient(45deg, #f33607, #df0d7d);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+  width: auto;
+  display: inline-block;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #df0d7d, #f33607);
+}
+
+/* Form */
+.form-container {
+  background: white;
+  color: black;
+  width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.form-container h2 {
+  text-align: center;
+  color: #120A8F;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(45deg, #f33607, #df0d7d);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #df0d7d, #f33607);
+}
+
+/* Payment Section */
+.payment-container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.payment-info {
+  background: white;
+  color: black;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}

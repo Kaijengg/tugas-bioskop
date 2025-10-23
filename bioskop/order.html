@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Tiket</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a class="active" href="order.html">Pemesanan</a>
+    <a href="payment.html">Pembayaran</a>
+    <div class="right-text">Pajri Cinema</div>
+  </div>
+
+  <div class="form-container">
+    <h2>Form Pemesanan Tiket</h2>
+    <form action="payment.html" method="GET">
+      <label for="film">Pilih Film:</label>
+      <select id="film" name="film" required>
+        <option value="">-- Pilih Film --</option>
+        <option value="Kimetsu no Yaiba: Infinity Castle">Kimetsu no Yaiba: Infinity Castle</option>
+        <option value="Chainsaw Man">Chainsaw Man</option>
+        <option value="Takopi’s Original Sin">Takopi’s Original Sin</option>
+      </select>
+
+      <label for="name">Nama Pemesan:</label>
+      <input type="text" id="name" name="name" placeholder="Masukkan nama anda" required>
+
+      <label for="tickets">Jumlah Tiket:</label>
+      <input type="number" id="tickets" name="tickets" min="1" max="10" required>
+
+      <label for="date">Tanggal Tonton:</label>
+      <input type="date" id="date" name="date" required>
+
+      <button type="submit">Lanjut ke Pembayaran</button>
+    </form>
+  </div>
+
+</body>
+</html>
